@@ -43,7 +43,7 @@ Finally, we need to ensure ember-cli-htmlbars is listed as a dependency for comp
 </ul>
 <li>
 Within your extensions root directory you will find an <code>index.js</code> file, you'll use this to setup and configure your engine for your extension. Which should look something like this below. You can find more about what hooks can be added to furthermore configure your extension here <a href="https://ember-cli.com/api/classes/emberaddon">ember addon API reference</a>.
-<pre>
+<pre class="javascript">
 'use strict';
 const { buildEngine } = require('ember-engines/lib/engine-addon');
 const { name } = require('./package');
