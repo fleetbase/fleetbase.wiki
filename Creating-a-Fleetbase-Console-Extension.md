@@ -69,3 +69,25 @@ module.exports = buildEngine({
 </ol>
 </li>
 </ol>
+
+Some very import `devDependencies` you'll want to add to your fleetbase console extension.
+
+```
+"ember-engines": "^0.8.23",
+"ember-composable-helpers": "^5.0.0",
+"ember-math-helpers": "^2.18.2",
+"ember-concurrency": "^2.3.7",
+"ember-concurrency-decorators": "^2.0.3",
+"ember-data": "~4.6.0",
+```
+
+Some important `dependencies` to add:
+
+```
+"@fortawesome/ember-fontawesome": "^0.4.1",
+"@fortawesome/fontawesome-svg-core": "^6.4.0",
+"@fortawesome/free-solid-svg-icons": "^6.4.0",
+"ember-wormhole": "^0.6.0",
+```
+
+To be continued
