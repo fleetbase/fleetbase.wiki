@@ -90,4 +90,24 @@ Some important `dependencies` to add:
 "ember-wormhole": "^0.6.0",
 ```
 
+Your config/environment.js must define `modulePrefix` and will look something like this:
+
+```
+'use strict';
+const { name } = require('../package');
+
+module.exports = function (environment) {
+  let ENV = {
+      modulePrefix: name,
+      environment,
+  };
+
+  return ENV;
+};
+
+function getenv(variable, defaultValue = null) {
+  return process.env[variable] !== undefined ? process.env[variable] : defaultValue;
+}
+```
+
 To be continued
