@@ -90,7 +90,7 @@ Some important `dependencies` to add:
 "ember-wormhole": "^0.6.0",
 ```
 
-Your config/environment.js must define `modulePrefix` and will look something like this:
+Your `config/environment.js` must define `modulePrefix` and will look something like this:
 
 ```
 'use strict';
@@ -108,6 +108,26 @@ module.exports = function (environment) {
 function getenv(variable, defaultValue = null) {
   return process.env[variable] !== undefined ? process.env[variable] : defaultValue;
 }
+```
+
+Your `index.js` should look like this:
+
+```
+'use strict';
+const { buildEngine } = require('ember-engines/lib/engine-addon');
+const { name } = require('./package');
+
+module.exports = buildEngine({
+    name,
+
+    lazyLoading: {
+        enabled: true,
+    },
+
+    isDevelopingAddon() {
+        return true;
+    },
+});
 ```
 
 To be continued
